@@ -243,13 +243,13 @@ button {
     color: var(--text-secondary);
 }
 
-.nav-links > a:not(.nav-cta) {
+.nav-links>a:not(.nav-cta) {
     position: relative;
     padding: 6px 0;
     transition: color 0.3s ease;
 }
 
-.nav-links > a:not(.nav-cta)::after {
+.nav-links>a:not(.nav-cta)::after {
     content: "";
     position: absolute;
     left: 0;
@@ -262,13 +262,13 @@ button {
     transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.nav-links > a:not(.nav-cta):hover,
-.nav-links > a:not(.nav-cta).active {
+.nav-links>a:not(.nav-cta):hover,
+.nav-links>a:not(.nav-cta).active {
     color: var(--accent-bright);
 }
 
-.nav-links > a:not(.nav-cta):hover::after,
-.nav-links > a:not(.nav-cta).active::after {
+.nav-links>a:not(.nav-cta):hover::after,
+.nav-links>a:not(.nav-cta).active::after {
     transform: scaleX(1);
     transform-origin: left;
 }
@@ -735,10 +735,10 @@ button {
     bottom: 10%;
     border-radius: 50%;
     background: radial-gradient(circle at 30% 30%,
-        rgba(255, 255, 255, 0.75) 0%,
-        rgba(131, 186, 255, 0.45) 38%,
-        rgba(86, 147, 235, 0.14) 72%,
-        rgba(86, 147, 235, 0.04) 100%);
+            rgba(255, 255, 255, 0.75) 0%,
+            rgba(131, 186, 255, 0.45) 38%,
+            rgba(86, 147, 235, 0.14) 72%,
+            rgba(86, 147, 235, 0.04) 100%);
     border: 1px solid rgba(173, 212, 255, 0.45);
     box-shadow: inset -3px -3px 8px rgba(86, 147, 235, 0.22),
         0 4px 16px rgba(86, 147, 235, 0.22);
@@ -749,22 +749,101 @@ button {
 
 [data-theme="light"] .hero-bubble {
     background: radial-gradient(circle at 30% 30%,
-        rgba(255, 255, 255, 0.92) 0%,
-        rgba(86, 147, 235, 0.38) 45%,
-        rgba(54, 120, 208, 0.14) 100%);
+            rgba(255, 255, 255, 0.92) 0%,
+            rgba(86, 147, 235, 0.38) 45%,
+            rgba(54, 120, 208, 0.14) 100%);
     border-color: rgba(54, 120, 208, 0.35);
 }
 
-.hero-bubble.b1 { width: 18px; height: 18px; left: 16%; --b-dur: 5.2s; --b-delay: 0s; --b-x: 16px; }
-.hero-bubble.b2 { width: 28px; height: 28px; left: 28%; --b-dur: 6.4s; --b-delay: -1.6s; --b-x: -20px; }
-.hero-bubble.b3 { width: 14px; height: 14px; left: 42%; --b-dur: 4.6s; --b-delay: -2.8s; --b-x: 18px; }
-.hero-bubble.b4 { width: 34px; height: 34px; left: 58%; --b-dur: 7.2s; --b-delay: -0.9s; --b-x: -22px; }
-.hero-bubble.b5 { width: 20px; height: 20px; left: 72%; --b-dur: 5.6s; --b-delay: -3.4s; --b-x: 14px; }
-.hero-bubble.b6 { width: 12px; height: 12px; left: 84%; --b-dur: 4.3s; --b-delay: -1.1s; --b-x: -14px; }
-.hero-bubble.b7 { width: 24px; height: 24px; left: 22%; --b-dur: 6.8s; --b-delay: -4.2s; --b-x: 22px; }
-.hero-bubble.b8 { width: 16px; height: 16px; left: 50%; --b-dur: 5.0s; --b-delay: -2.1s; --b-x: -16px; }
-.hero-bubble.b9 { width: 22px; height: 22px; left: 66%; --b-dur: 6.1s; --b-delay: -4.9s; --b-x: 18px; }
-.hero-bubble.b10 { width: 15px; height: 15px; left: 79%; --b-dur: 4.8s; --b-delay: -3.0s; --b-x: -18px; }
+.hero-bubble.b1 {
+    width: 18px;
+    height: 18px;
+    left: 16%;
+    --b-dur: 5.2s;
+    --b-delay: 0s;
+    --b-x: 16px;
+}
+
+.hero-bubble.b2 {
+    width: 28px;
+    height: 28px;
+    left: 28%;
+    --b-dur: 6.4s;
+    --b-delay: -1.6s;
+    --b-x: -20px;
+}
+
+.hero-bubble.b3 {
+    width: 14px;
+    height: 14px;
+    left: 42%;
+    --b-dur: 4.6s;
+    --b-delay: -2.8s;
+    --b-x: 18px;
+}
+
+.hero-bubble.b4 {
+    width: 34px;
+    height: 34px;
+    left: 58%;
+    --b-dur: 7.2s;
+    --b-delay: -0.9s;
+    --b-x: -22px;
+}
+
+.hero-bubble.b5 {
+    width: 20px;
+    height: 20px;
+    left: 72%;
+    --b-dur: 5.6s;
+    --b-delay: -3.4s;
+    --b-x: 14px;
+}
+
+.hero-bubble.b6 {
+    width: 12px;
+    height: 12px;
+    left: 84%;
+    --b-dur: 4.3s;
+    --b-delay: -1.1s;
+    --b-x: -14px;
+}
+
+.hero-bubble.b7 {
+    width: 24px;
+    height: 24px;
+    left: 22%;
+    --b-dur: 6.8s;
+    --b-delay: -4.2s;
+    --b-x: 22px;
+}
+
+.hero-bubble.b8 {
+    width: 16px;
+    height: 16px;
+    left: 50%;
+    --b-dur: 5.0s;
+    --b-delay: -2.1s;
+    --b-x: -16px;
+}
+
+.hero-bubble.b9 {
+    width: 22px;
+    height: 22px;
+    left: 66%;
+    --b-dur: 6.1s;
+    --b-delay: -4.9s;
+    --b-x: 18px;
+}
+
+.hero-bubble.b10 {
+    width: 15px;
+    height: 15px;
+    left: 79%;
+    --b-dur: 4.8s;
+    --b-delay: -3.0s;
+    --b-x: -18px;
+}
 
 /* Expanding Bubble Ripple Rings around Hero Logo */
 .bubble-ring {
@@ -868,14 +947,14 @@ button {
     animation-delay: 0.75s;
 }
 
-.card-back > b {
+.card-back>b {
     display: block;
     font: 800 37px/1 Manrope;
     letter-spacing: -2px;
     margin-top: 34px;
 }
 
-.card-back > b span {
+.card-back>b span {
     float: right;
     font-size: 27px;
 }
@@ -1137,7 +1216,7 @@ button {
     margin-bottom: 48px;
 }
 
-.section-heading > p {
+.section-heading>p {
     max-width: 290px;
     color: var(--text-secondary);
     font-size: 13px;
@@ -1342,7 +1421,7 @@ button {
     margin-bottom: 22px;
 }
 
-.service-card > a {
+.service-card>a {
     font-size: 10px;
     font-weight: 800;
     margin-top: auto;
@@ -1353,12 +1432,12 @@ button {
     justify-content: space-between;
 }
 
-.service-card > a span {
+.service-card>a span {
     display: inline-block;
     transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.service-card:hover > a span {
+.service-card:hover>a span {
     transform: translate(4px, -3px);
 }
 
@@ -1468,7 +1547,7 @@ button {
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.process .section-heading > p {
+.process .section-heading>p {
     color: var(--process-muted);
 }
 
@@ -1510,7 +1589,7 @@ button {
     margin: 0;
 }
 
-.process-step > span {
+.process-step>span {
     font: 800 12px Manrope;
     color: var(--accent);
     display: inline-block;
@@ -1546,9 +1625,9 @@ button {
     margin-right: 0;
     border: 1px solid rgba(86, 147, 235, 0.14);
     transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow 0.3s ease,
-                background 0.3s ease,
-                border-color 0.3s ease;
+        box-shadow 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
 }
 
 [data-theme="dark"] .process-step:hover {
@@ -1572,7 +1651,7 @@ button {
     color: var(--text-primary);
 }
 
-[data-theme="dark"] .process .section-heading > p {
+[data-theme="dark"] .process .section-heading>p {
     color: var(--text-secondary);
 }
 
@@ -1597,7 +1676,7 @@ button {
 
 .cta-box .eyebrow,
 .cta-box h2,
-.cta-box > p,
+.cta-box>p,
 .cta-box .btn,
 .cta-box .social_med {
     position: relative;
@@ -1609,7 +1688,7 @@ button {
     margin: 24px 0 17px;
 }
 
-.cta-box > p {
+.cta-box>p {
     max-width: 460px;
     color: var(--text-secondary);
     font-size: 14px;
@@ -1703,7 +1782,7 @@ button {
     font-size: 19px;
 }
 
-.footer-top > p {
+.footer-top>p {
     font-size: 12px;
     color: #9b9e93;
     line-height: 1.7;
@@ -1781,6 +1860,7 @@ button {
     from {
         opacity: 0;
     }
+
     to {
         opacity: 1;
     }
@@ -1791,6 +1871,7 @@ button {
         opacity: 0;
         transform: translateY(-10px) scale(0.92);
     }
+
     to {
         opacity: 1;
         transform: translateY(0) scale(1);
@@ -1802,6 +1883,7 @@ button {
         opacity: 0;
         transform: translateY(24px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -1813,6 +1895,7 @@ button {
         opacity: 0;
         transform: scale(0.92) translateY(22px);
     }
+
     to {
         opacity: 1;
         transform: scale(1) translateY(0);
@@ -1820,33 +1903,44 @@ button {
 }
 
 @keyframes heroLogoVibrate {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
     }
+
     20% {
         transform: translate3d(-1.5px, -3px, 0) scale(1.03) rotate(-1.2deg);
     }
+
     40% {
         transform: translate3d(1.5px, -5px, 0) scale(1.05) rotate(1.2deg);
     }
+
     60% {
         transform: translate3d(-1px, -2px, 0) scale(1.02) rotate(-0.8deg);
     }
+
     80% {
         transform: translate3d(1px, 1px, 0) scale(1.01) rotate(0.8deg);
     }
 }
 
 @keyframes heroVibrateBubble {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translate3d(0, 0, 0) scale(1);
     }
+
     25% {
         transform: translate3d(2px, -6px, 0) scale(1.012);
     }
+
     50% {
         transform: translate3d(-2px, -10px, 0) scale(1.02);
     }
+
     75% {
         transform: translate3d(1.5px, -4px, 0) scale(1.008);
     }
@@ -1856,9 +1950,11 @@ button {
     0% {
         box-shadow: 0 0 0 0 var(--accent-glow);
     }
+
     70% {
         box-shadow: 0 0 0 9px rgba(86, 147, 235, 0);
     }
+
     100% {
         box-shadow: 0 0 0 0 rgba(86, 147, 235, 0);
     }
@@ -1868,6 +1964,7 @@ button {
     from {
         transform: rotate(0deg);
     }
+
     to {
         transform: rotate(360deg);
     }
@@ -1877,6 +1974,7 @@ button {
     from {
         transform: rotate(360deg);
     }
+
     to {
         transform: rotate(0deg);
     }
@@ -1886,61 +1984,80 @@ button {
     from {
         transform: rotate(0deg);
     }
+
     to {
         transform: rotate(360deg);
     }
 }
 
 @keyframes floatCardFront {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: rotate(-7deg) translate(-15px, 5px);
     }
+
     50% {
         transform: rotate(-5deg) translate(-15px, -9px);
     }
 }
 
 @keyframes floatCardBack {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: rotate(12deg) translate(70px, -4px);
     }
+
     50% {
         transform: rotate(14deg) translate(72px, -16px);
     }
 }
 
 @keyframes heroLogoFloat {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0) scale(1);
     }
+
     50% {
         transform: translateY(-5px) scale(1.04);
     }
 }
 
 @keyframes logoCorePulse {
-    0%, 100% {
+
+    0%,
+    100% {
         box-shadow: 0 12px 28px rgba(86, 147, 235, 0.32), inset 0 0 18px rgba(86, 147, 235, 0.16);
     }
+
     50% {
         box-shadow: 0 16px 40px rgba(86, 147, 235, 0.55), inset 0 0 22px rgba(86, 147, 235, 0.28);
     }
 }
 
 @keyframes floatTag {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-9px);
     }
 }
 
 @keyframes twinkleSpin {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: rotate(0deg) scale(1);
         opacity: 0.75;
     }
+
     50% {
         transform: rotate(90deg) scale(1.2);
         opacity: 1;
@@ -1948,10 +2065,13 @@ button {
 }
 
 @keyframes twinkleFloat {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0) scale(0.9);
         opacity: 0.65;
     }
+
     50% {
         transform: translateY(-8px) scale(1.2);
         opacity: 1;
@@ -1959,9 +2079,12 @@ button {
 }
 
 @keyframes barPulse {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: scaleY(1);
     }
+
     50% {
         transform: scaleY(0.72);
     }
@@ -1972,6 +2095,7 @@ button {
         transform: translate(0, 0) scale(1);
         opacity: 0.75;
     }
+
     100% {
         transform: translate(-25px, 20px) scale(1.08);
         opacity: 1;
@@ -1982,6 +2106,7 @@ button {
     0% {
         background-position: 0 0;
     }
+
     100% {
         background-position: 70px 70px;
     }
@@ -1999,16 +2124,20 @@ button {
         transform: translate3d(0, 20px, 0) scale(0.45);
         opacity: 0;
     }
+
     18% {
         opacity: 0.85;
     }
+
     55% {
         transform: translate3d(var(--b-x, 14px), -190px, 0) scale(1.05);
         opacity: 0.72;
     }
+
     85% {
         opacity: 0.35;
     }
+
     100% {
         transform: translate3d(calc(var(--b-x, 14px) * -0.5), -390px, 0) scale(0.75);
         opacity: 0;
@@ -2020,9 +2149,11 @@ button {
         transform: scale(0.95);
         opacity: 0.72;
     }
+
     70% {
         opacity: 0.22;
     }
+
     100% {
         transform: scale(1.9);
         opacity: 0;
@@ -2030,14 +2161,18 @@ button {
 }
 
 @keyframes bubbleMorph {
-    0%, 100% {
+
+    0%,
+    100% {
         border-radius: 52% 48% 54% 46% / 48% 52% 46% 54%;
         transform: translateY(0) scale(1);
     }
+
     33% {
         border-radius: 47% 53% 48% 52% / 54% 46% 52% 48%;
         transform: translateY(-4px) scale(1.03);
     }
+
     66% {
         border-radius: 54% 46% 51% 49% / 46% 54% 49% 51%;
         transform: translateY(2px) scale(0.985);
@@ -2241,7 +2376,7 @@ button {
         display: block;
     }
 
-    .section-heading > p {
+    .section-heading>p {
         margin-top: 22px;
     }
 
@@ -2337,7 +2472,7 @@ button {
         flex-wrap: wrap;
     }
 
-    .footer-top > p {
+    .footer-top>p {
         margin-left: auto;
     }
 
