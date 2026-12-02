@@ -39,10 +39,10 @@
     --statement-em: #ffffff;
     --statement-body: #dceaff;
 
-    --process-bg: #edf4ff;
-    --process-ink: #141923;
-    --process-muted: #52647d;
-    --process-border: #cbd9eb;
+    --process-bg: #0d1521;
+    --process-ink: #e8edf5;
+    --process-muted: #8fa3bb;
+    --process-border: rgba(86, 147, 235, 0.18);
 
     --service-dark-bg: #172233;
     --service-dark-ink: #f5f5ef;
@@ -1530,6 +1530,50 @@ button {
     color: var(--process-muted);
     line-height: 1.8;
     max-width: 220px;
+}
+
+/* Dark-mode enhancement for process steps */
+[data-theme="dark"] .process {
+    background: linear-gradient(160deg, #0a1220 0%, #0d1521 60%, #111c2e 100%);
+}
+
+[data-theme="dark"] .process-step {
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 28px 20px 24px 20px;
+    border-right: none;
+    margin-right: 0;
+    border: 1px solid rgba(86, 147, 235, 0.14);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.3s ease,
+                background 0.3s ease,
+                border-color 0.3s ease;
+}
+
+[data-theme="dark"] .process-step:hover {
+    transform: translateY(-6px);
+    background: rgba(86, 147, 235, 0.07);
+    border-color: rgba(86, 147, 235, 0.35);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(86, 147, 235, 0.1);
+}
+
+[data-theme="dark"] .process-step:last-child {
+    border: 1px solid rgba(86, 147, 235, 0.14);
+    margin: 0;
+}
+
+[data-theme="dark"] .process-grid {
+    gap: 16px;
+    border-top: none;
+}
+
+[data-theme="dark"] .process .section-heading h2 {
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .process .section-heading > p {
+    color: var(--text-secondary);
 }
 
 /* ==========================================
