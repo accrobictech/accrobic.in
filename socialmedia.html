@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('accrobic-theme');
+                var theme = saved === 'light' || saved === 'dark'
+                    ? saved
+                    : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) { }
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Services | AccrobicTech</title>
+    <link rel="icon" type="image/png" href="assets/accrobictech-logo.png">
+
+    <!-- SEO Meta Description -->
+    <meta name="description"
+        content="Learn about AccrobicTech, founded by Bharat Bhatt. We provide website design and development, social media marketing, logo design, branding and digital marketing services.">
+
+    <!-- SEO Keywords -->
+    <meta name="keywords"
+        content="A,Acc,Accro,Accrob,Accrobic,AccrobicTech, AccrobicTech Solutions, AccrobicTech Founder, Bharat Bhatt, Digital Marketing Agency, Website Designing, Social Media Marketing, Logo Design, Branding">
+
+    <!-- Author -->
+    <meta name="author" content="Bharat Bhatt">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.accrobictech.in/websiteservices.html">
+
+    <!-- Open Graph SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Us | AccrobicTech - Digital Business Growth Agency">
+    <meta property="og:description"
+        content="Discover AccrobicTech, a digital business growth agency founded by Bharat Bhatt.">
+    <meta property="og:url" content="https://www.accrobictech.in/websiteservices.html">
+    <meta property="og:site_name" content="AccrobicTech Solutions">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Organization and Founder Structured Data -->
+</head>
+
+<body id="top">
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="index.html#home" aria-label="AccrobicTech home">
+                <img class="brand-logo" src="assets/accrobictech-logo.png" alt="AccrobicTech official logo">
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="websiteservices.html">Website Services</a>
+                <a href="socialmedia.html" class="active" >Social Media</a>
+                <a href="branding.html">Branding</a>
+                <a class="nav-cta" href="index.html#contact">Let’s work together <span>↗</span></a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode"
+                    title="Toggle dark/light mode">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+                        </path>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-section" id="about">
+            <div class="ab_acc" data-reveal>
+               
+            </div>
+
+            <div class="ab_acc" id="bharat-bhatt" data-reveal>
+                
+            </div>
+            <div class="ab_acc" id="prince-panwar" data-reveal>
+                
+
+
+            </div>
+
+            <div class="ab_acc" data-reveal>
+                
+            </div>
+
+            <div class="ab_acc" data-reveal="scale-up">
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-top">
+            <a class="brand footer-brand" href="index.html#home">
+                <img class="brand-logo" src="assets/accrobictech-logo.png" alt="AccrobicTech official logo">
+            </a>
+            <p>Creative thinking for<br>businesses ready to grow.</p>
+            <a class="back-top" href="#top">BACK TO TOP ↑</a>
+        </div>
+        <div class="container footer-bottom">
+            <span>© <span id="year"></span> AccrobicTech. All rights reserved.</span>
+            <span>DESIGNED TO MAKE AN IMPACT.</span>
+            <a href="mailto:accrobictech@gmail.com">accrobictech@gmail.com</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
