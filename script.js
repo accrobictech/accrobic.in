@@ -161,3 +161,24 @@
 
   onScroll();
 })();
+
+document.addEventListener("DOMContentLoaded", function () {
+    // Never redirect the 404 page itself
+    if (window.location.pathname.endsWith("/404.html")) {
+        return;
+    }
+
+    const mainContent = document.querySelector("main");
+
+    // Check whether the main content has meaningful content
+    const hasContent = mainContent && (
+        mainContent.textContent.trim().length > 0 ||
+        mainContent.querySelector(
+            "img, video, iframe, svg, canvas, form"
+        )
+    );
+
+    if (!hasContent) {
+        window.location.replace("/404.html");
+    }
+});
