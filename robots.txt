@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /founders/
+
+User-agent: Googlebot-Image
+Allow: /
 
 Sitemap: https://www.accrobictech.in/sitemap.xml
