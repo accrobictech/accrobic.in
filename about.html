@@ -58,50 +58,76 @@
     <link rel="stylesheet" href="styles.css">
 
     <!-- Organization and Founder Structured Data -->
-    <script type="application/ld+json">
+   
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.accrobictech.in/#organization",
+      "name": "AccrobicTech",
+      "alternateName": "AccrobicTech Solutions",
+      "url": "https://www.accrobictech.in/",
+      "description": "AccrobicTech is a digital business growth agency offering website design and development, social media marketing, logo design, branding and digital marketing services.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.accrobictech.in/logo.png"
+      },
+      "image": [
+        "https://www.accrobictech.in/founders/Founder.png",
+        "https://www.accrobictech.in/founders/co_founder.jpeg"
+      ],
+      "founder": [
         {
-          "@type": "Organization",
-          "@id": "https://www.accrobictech.in/#organization",
-          "name": "AccrobicTech",
-          "url": "https://www.accrobictech.in/",
-          "description": "AccrobicTech is a digital business growth agency offering website design and development, social media marketing, logo design, branding and digital marketing services.",
-          "founder": [
-           {
-            "@id": "https://www.accrobictech.in/about.html#bharat-bhatt"
-          },
-          {
-            "@id": "https://www.accrobictech.in/about.html#prince-panwar"
-          }
-          ]
+          "@id": "https://www.accrobictech.in/about.html#bharat-bhatt"
         },
         {
-          "@type": "Person",
-          "@id": "https://www.accrobictech.in/about.html#bharat-bhatt",
-          "name": "Bharat Bhatt",
-          "jobTitle": "Founder",
-          "image": "https://www.accrobictech.in/founders/Founder.png",
-          "worksFor": {
-            "@id": "https://www.accrobictech.in/#organization"
-          },
-          "url": "https://www.accrobictech.in/about.html#bharat-bhatt"
-        },
-        {
-          "@type": "Person",
-          "@id": "https://www.accrobictech.in/about.html#prince-panwar",
-          "name": "Prince Panwar",
-          "jobTitle": "CO-Founder",
-          "image": "https://www.accrobictech.in/founders/co_founder.jpeg",
-          "worksFor": {
-            "@id": "https://www.accrobictech.in/#organization"
-          },
-          "url": "https://www.accrobictech.in/about.html#prince-panwar"
+          "@id": "https://www.accrobictech.in/about.html#prince-panwar"
         }
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.accrobictech.in/#website",
+      "url": "https://www.accrobictech.in/",
+      "name": "AccrobicTech",
+      "publisher": {
+        "@id": "https://www.accrobictech.in/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.accrobictech.in/about.html#bharat-bhatt",
+      "name": "Bharat Bhatt",
+      "jobTitle": "Founder",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.accrobictech.in/founders/Founder.png"
+      },
+      "worksFor": {
+        "@id": "https://www.accrobictech.in/#organization"
+      },
+      "mainEntityOfPage": "https://www.accrobictech.in/about.html#bharat-bhatt"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.accrobictech.in/about.html#prince-panwar",
+      "name": "Prince Panwar",
+      "jobTitle": "Co-Founder",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.accrobictech.in/founders/co_founder.jpeg"
+      },
+      "worksFor": {
+        "@id": "https://www.accrobictech.in/#organization"
+      },
+      "mainEntityOfPage": "https://www.accrobictech.in/about.html#prince-panwar"
     }
-    </script>
+  ]
+}
+</script>
+
 </head>
 
 <body id="top">
@@ -161,7 +187,7 @@
                 <h1>Bharat Bhatt</h1>
                 <h3> Founder | AccrobicTech</h3>
                 <div class="founder_img">
-                    <img src="founders/Founder.png" alt="Bharat Bhatt">
+                    <img src="founders/Founder.png" alt="Bharat Bhatt - Founder of AccrobicTech">
                 </div>
                 <p>Bharat Bhatt is the Founder of Accrobictech Solutions, a digital business growth agency helping
                     businesses build and strengthen their online presence through creative and effective digital
@@ -180,7 +206,7 @@
                 <h1>Prince Panwar</h1>
                 <h3>Co-Founder | Accrobictech Solutions</h3>
                 <div class="founder_img">
-                    <img src="founders/co_founder.jpeg" alt="Prince Panwar">
+                    <img src="founders/co_founder.jpeg" alt="Prince Panwar - Co-Founder of AccrobicTech">
                 </div>
                 <p>Prince Panwar is the Co-Founder of Accrobictech Solutions and a Front-End Developer with 1 year of
                     hands-on experience in building responsive and user-friendly web applications. Specializing in
