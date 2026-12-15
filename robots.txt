@@ -4,4 +4,4 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
-Sitemap: https://www.accrobictech.in/sitemap.xml
+Sitemap: https://accrobictech.in/sitemap.xml
