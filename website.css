@@ -92,10 +92,15 @@
 
 .medical {
   background: linear-gradient(135deg, #176e9c, #42c9d8);
+  
 }
-
-.food {
-  background: linear-gradient(135deg, #a94e38, #f4a64a);
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+  .food {
+    background: linear-gradient(135deg, #a94e38, #f4a64a);
 }
 
 .event {
