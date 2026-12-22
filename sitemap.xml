@@ -8,7 +8,15 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://accrobictech.in/</loc>
   </url>
-  
+  <url>
+    <loc>https://accrobictech.in/websiteservices.html</loc>
+  </url>
+  <!-- <url>
+    <loc>https://accrobictech.in/socialmedia.html</loc>
+  </url>
+  <url>
+    <loc>https://accrobictech.in/branding.html</loc>
+  </url> -->
   <url>
     <loc>https://accrobictech.in/about.html</loc>
     <image:image>

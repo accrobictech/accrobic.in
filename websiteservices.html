@@ -2,226 +2,226 @@
 <html lang="en" data-theme="dark">
 
 <head>
-    <script>
-        (function () {
-            try {
-                var saved = localStorage.getItem('accrobic-theme');
-                var theme = saved === 'light' || saved === 'dark'
-                    ? saved
-                    : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-                document.documentElement.setAttribute('data-theme', theme);
-            } catch (e) { }
-        })();
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Services | AccrobicTech</title>
-    <link rel="icon" type="image/png" href="assets/accrobictech-logo.png">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('accrobic-theme');
+        var theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) { }
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Services | AccrobicTech</title>
+  <link rel="icon" type="image/png" href="assets/accrobictech-logo.png">
 
-    <!-- SEO Meta Description -->
-    <meta name="description"
-        content="Learn about AccrobicTech, founded by Bharat Bhatt. We provide website design and development, social media marketing, logo design, branding and digital marketing services.">
+  <!-- SEO Meta Description -->
+  <meta name="description"
+    content="Learn about AccrobicTech, founded by Bharat Bhatt. We provide website design and development, social media marketing, logo design, branding and digital marketing services.">
 
-    <!-- SEO Keywords -->
-    <meta name="keywords"
-        content="A,Acc,Accro,Accrob,Accrobic,AccrobicTech, AccrobicTech Solutions, AccrobicTech Founder, Bharat Bhatt, Digital Marketing Agency, Website Designing, Social Media Marketing, Logo Design, Branding">
+  <!-- SEO Keywords -->
+  <meta name="keywords"
+    content="A,Acc,Accro,Accrob,Accrobic,AccrobicTech, AccrobicTech Solutions, AccrobicTech Founder, Bharat Bhatt, Digital Marketing Agency, Website Designing, Social Media Marketing, Logo Design, Branding">
 
-    <!-- Author -->
-    <meta name="author" content="Bharat Bhatt">
+  <!-- Author -->
+  <meta name="author" content="Bharat Bhatt">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.accrobictech.in/websiteservices.html">
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.accrobictech.in/websiteservices.html">
 
-    <!-- Open Graph SEO -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="About Us | AccrobicTech - Digital Business Growth Agency">
-    <meta property="og:description"
-        content="Discover AccrobicTech, a digital business growth agency founded by Bharat Bhatt.">
-    <meta property="og:url" content="https://www.accrobictech.in/websiteservices.html">
-    <meta property="og:site_name" content="AccrobicTech Solutions">
+  <!-- Open Graph SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Website Services | AccrobicTech - Digital Business Growth Agency">
+  <meta property="og:description"
+    content="Discover AccrobicTech, a digital business growth agency founded by Bharat Bhatt.">
+  <meta property="og:url" content="https://www.accrobictech.in/websiteservices.html">
+  <meta property="og:site_name" content="AccrobicTech Solutions">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="website.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="website.css">
 
-    <!-- Organization and Founder Structured Data -->
+  <!-- Organization and Founder Structured Data -->
 </head>
 
-<body id="top">
-    <div class="scroll-progress" aria-hidden="true"></div>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
-    <header class="site-header">
-        <nav class="nav container" aria-label="Main navigation">
-            <a class="brand" href="index.html#home" aria-label="AccrobicTech home">
-                <img class="brand-logo" src="assets/accrobictech-logo.png" alt="AccrobicTech official logo">
-            </a>
-
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="websiteservices.html" class="active">Website Services</a>
-                <a href="socialmedia.html" >Social Media</a>
-                <a href="branding.html">Branding</a>
-                <a class="nav-cta" href="index.html#contact">Let’s work together <span>↗</span></a>
-            </div>
-
-            <div class="nav-actions">
-                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode"
-                    title="Toggle dark/light mode">
-                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <circle cx="12" cy="12" r="4"></circle>
-                        <path
-                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
-                        </path>
-                    </svg>
-                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                </button>
-                <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
-                    <span></span><span></span>
-                </button>
-            </div>
-        </nav>
-    </header>
-      <main>
-          <section class="web-services" id="web-services">
-  <div class="web-container">
-
-    <div class="web-heading">
-      <span class="web-tag">OUR WEBSITE SERVICES</span>
-      <h2>We Build Websites That <span>Grow Businesses.</span></h2>
-      <p>
-        From creative design to a complete online presence,
-        we bring your ideas to life.
-      </p>
-    </div>
-
-    <!-- Project showcase -->
-    <div class="project-grid">
-
-      <article class="project-card">
-        <div class="project-visual medical">
-          <video src="assets/webpro.mp4" autoplay muted loop></video>
-          <span>01</span>
-          <i class="fa-solid fa-heart-pulse"></i>
-        </div>
-        <div class="project-info">
-          <span class="project-category">CUP CRUNCH</span>
-          <h3>Cup Crunch</h3>
-          <p>A digital beverage project designed to showcase innovative edible cups.</p>
-          <a href="https://bharatbhatt003.github.io/cupcrunch/" class="project-link">View Project ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-visual food">
-          <video src="assets/webpro2.mp4" autoplay muted loop></video>
-          <span>02</span>
-          <i class="fa-solid fa-utensils"></i>
-        </div>
-        <div class="project-info">
-          <span class="project-category">REAL ESTATE</span>
-          <h3>Zendwella</h3>
-          <p>A real estate platform concept with a
-            user-friendly digital experience.</p>
-            <a href="https://bharatbhatt003.github.io/zendwella.com/" class="project-link">View Project ↗</a>
-          </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-visual event">
-          <video src="assets/webpro3.mp4" autoplay muted loop></video>
-          <span>03</span>
-          <i class="fa-solid fa-calendar-check"></i>
-        </div>
-        <div class="project-info">
-          <span class="project-category">FOOD & RESTAURANT</span>
-          <h3>WorldPlate</h3>
-          <p>A website project focused on presenting
-            and managing event-related information.</p>
-          <a href="https://restaurant-psi-opal-72.vercel.app/" class="project-link">View Project ↗</a>
-        </div>
-      </article>
-
-    </div>
-
-    <!-- Supporting services -->
-    <div class="website-extras">
-      <div class="extras-heading">
-        <span class="web-tag">COMPLETE ONLINE SOLUTIONS</span>
-        <h3>Everything You Need to Go Online.</h3>
-      </div>
-
-      <div class="extras-grid">
-
-        <div class="extra-item">
-          <i class="fa-solid fa-magnifying-glass-chart"></i>
-          <div>
-            <h4>SEO Optimization</h4>
-            <p>Improve your website's search visibility
-              and organic reach.</p>
-          </div>
-        </div>
-
-        <div class="extra-item">
-          <i class="fa-solid fa-globe"></i>
-          <div>
-            <h4>Domain Registration</h4>
-            <p>Get a professional domain name
-              for your business.</p>
-          </div>
-        </div>
-
-        <div class="extra-item">
-          <i class="fa-solid fa-server"></i>
-          <div>
-            <h4>Web Hosting</h4>
-            <p>Get reliable hosting to keep
-              your website online.</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="web-cta">
-      <h3>Ready to Build Your Digital Presence?</h3>
-      <p>Let's create something amazing for your business.</p>
-      <a href="index.html#contact">
-        Let's Get Started <span>↗</span>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html#home" aria-label="AccrobicTech home">
+        <img class="brand-logo" src="assets/accrobictech-logo.png" alt="AccrobicTech official logo">
       </a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="websiteservices.html" class="active">Website Services</a>
+        <a href="socialmedia.html">Social Media</a>
+        <a href="branding.html">Branding</a>
+        <a class="nav-cta" href="index.html#contact">Let’s work together <span>↗</span></a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode"
+          title="Toggle dark/light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="web-services" id="web-services">
+      <div class="web-container">
+
+        <div class="web-heading">
+          <span class="web-tag">OUR WEBSITE SERVICES</span>
+          <h2>We Build Websites That <span>Grow Businesses.</span></h2>
+          <p>
+            From creative design to a complete online presence,
+            we bring your ideas to life.
+          </p>
+        </div>
+
+        <!-- Project showcase -->
+        <div class="project-grid">
+
+          <article class="project-card">
+            <div class="project-visual medical">
+              <video src="assets/webpro.mp4" autoplay muted loop></video>
+              <span>01</span>
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-category">CUP CRUNCH</span>
+              <h3>Cup Crunch</h3>
+              <p>A digital beverage project designed to showcase innovative edible cups.</p>
+              <a href="https://bharatbhatt003.github.io/cupcrunch/" class="project-link">View Project ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual food">
+              <video src="assets/webpro2.mp4" autoplay muted loop></video>
+              <span>02</span>
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-category">REAL ESTATE</span>
+              <h3>Zendwella</h3>
+              <p>A real estate platform concept with a
+                user-friendly digital experience.</p>
+              <a href="https://bharatbhatt003.github.io/zendwella.com/" class="project-link">View Project ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual event">
+              <video src="assets/webpro3.mp4" autoplay muted loop></video>
+              <span>03</span>
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-category">FOOD & RESTAURANT</span>
+              <h3>WorldPlate</h3>
+              <p>A website project focused on presenting
+                and managing event-related information.</p>
+              <a href="https://restaurant-psi-opal-72.vercel.app/" class="project-link">View Project ↗</a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Supporting services -->
+        <div class="website-extras">
+          <div class="extras-heading">
+            <span class="web-tag">COMPLETE ONLINE SOLUTIONS</span>
+            <h3>Everything You Need to Go Online.</h3>
+          </div>
+
+          <div class="extras-grid">
+
+            <div class="extra-item">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+              <div>
+                <h4>SEO Optimization</h4>
+                <p>Improve your website's search visibility
+                  and organic reach.</p>
+              </div>
+            </div>
+
+            <div class="extra-item">
+              <i class="fa-solid fa-globe"></i>
+              <div>
+                <h4>Domain Registration</h4>
+                <p>Get a professional domain name
+                  for your business.</p>
+              </div>
+            </div>
+
+            <div class="extra-item">
+              <i class="fa-solid fa-server"></i>
+              <div>
+                <h4>Web Hosting</h4>
+                <p>Get reliable hosting to keep
+                  your website online.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="web-cta">
+          <h3>Ready to Build Your Digital Presence?</h3>
+          <p>Let's create something amazing for your business.</p>
+          <a href="index.html#contact">
+            Let's Get Started <span>↗</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="index.html#home">
+        <img class="brand-logo" src="assets/accrobictech-logo.png" alt="AccrobicTech official logo">
+      </a>
+      <p>Creative thinking for<br>businesses ready to grow.</p>
+      <a class="back-top" href="#top">BACK TO TOP ↑</a>
     </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> AccrobicTech. All rights reserved.</span>
+      <span>DESIGNED TO MAKE AN IMPACT.</span>
+      <a href="mailto:accrobictech@gmail.com">accrobictech@gmail.com</a>
+    </div>
+  </footer>
 
-  </div>
-</section>
-        </main>
-
-    <footer class="footer">
-        <div class="container footer-top">
-            <a class="brand footer-brand" href="index.html#home">
-                <img class="brand-logo" src="assets/accrobictech-logo.png" alt="AccrobicTech official logo">
-            </a>
-            <p>Creative thinking for<br>businesses ready to grow.</p>
-            <a class="back-top" href="#top">BACK TO TOP ↑</a>
-        </div>
-        <div class="container footer-bottom">
-            <span>© <span id="year"></span> AccrobicTech. All rights reserved.</span>
-            <span>DESIGNED TO MAKE AN IMPACT.</span>
-            <a href="mailto:accrobictech@gmail.com">accrobictech@gmail.com</a>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>

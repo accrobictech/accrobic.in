@@ -2,8 +2,10 @@
 /* WEBSITE SERVICES SECTION */
 .web-services {
   padding: 100px 20px;
-  background: #0d1224;
-  color: #fff;
+  /* background: #0d1224; */
+   background: var(--bg-primary);
+  /* color: #fff; */
+  color:var(--text-primary);
   overflow: hidden;
 }
 
@@ -51,7 +53,7 @@
 }
 
 .project-card {
-  background: #171f37;
+  background:var(--bg-secondary);
   border: 1px solid rgba(255,255,255,.08);
   border-radius: 18px;
   overflow: hidden;
@@ -146,7 +148,7 @@ video {
   margin-top: 90px;
   padding: 45px;
   border-radius: 22px;
-  background: linear-gradient(135deg, #18233f, #20234a);
+  background: var(--bg-secondary);
   border: 1px solid rgba(255,255,255,.08);
 }
 
@@ -171,7 +173,7 @@ video {
   align-items: flex-start;
   gap: 18px;
   padding: 22px;
-  background: rgba(255,255,255,.05);
+  background: var(--bg-primary);
   border-radius: 14px;
   transition: .3s;
 }
