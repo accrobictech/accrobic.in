@@ -27,13 +27,13 @@
   letter-spacing: 2px;
 }
 
-.web-heading h2 {
+.web-heading h1 {
   font-size: clamp(32px, 5vw, 52px);
   line-height: 1.15;
   margin: 18px 0;
 }
 
-.web-heading h2 span {
+.web-heading h1 span {
   background: linear-gradient(90deg, #36c6df, #8271e8);
   -webkit-background-clip: text;
   background-clip: text;
