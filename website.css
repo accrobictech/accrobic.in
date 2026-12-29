@@ -200,6 +200,49 @@ video {
   margin: 0;
 }
 
+#website-faq {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 60px 15px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.website-faq-heading {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    width: 100%;
+    margin: 0 auto 40px;
+    gap: 12px;
+}
+
+.website-faq-heading h2 {
+    position: static !important;
+    transform: none !important;
+    width: 100%;
+    margin: 0 !important;
+    text-align: center !important;
+    font-size: clamp(28px, 4vw, 48px);
+}
+
+.website-faq-heading .web-tag {
+    position: static !important;
+    transform: none !important;
+    margin: 0 !important;
+    text-align: center;
+}
+
+#website-faq .faq-grid {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto !important;
+    box-sizing: border-box;
+}
+
 /* CTA */
 .web-cta {
   text-align: center;

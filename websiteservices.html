@@ -14,57 +14,138 @@
     })();
   </script>
 
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://accrobictech.in/websiteservices.html#webpage",
-      "url": "https://accrobictech.in/websiteservices.html",
-      "name": "Website Services - AccrobicTech"
+      "@id": "https://www.accrobictech.in/websiteservices.html#webpage",
+      "url": "https://www.accrobictech.in/websiteservices.html",
+      "name": "Website Design and Development Services",
+      "description": "Professional website design, responsive web development, SEO, domain registration and hosting services.",
+      "mainEntity": {
+        "@id": "https://www.accrobictech.in/websiteservices.html#service"
+      }
     },
     {
       "@type": "Organization",
-      "@id": "https://accrobictech.in/#organization",
-      "name": "AccrobicTech",
-      "url": "https://accrobictech.in/",
-      "logo": "https://accrobictech.in/logo.png",
-      "sameAs": [
-        "https://www.facebook.com/accrobictech.in",
-        "https://www.instagram.com/accrobictech.in/",
-        "https://www.linkedin.com/company/accrobictech-solutions/"
+      "@id": "https://www.accrobictech.in/#organization",
+      "name": "AccrobicTech Solutions",
+      "alternateName": "AccrobicTech",
+      "url": "https://www.accrobictech.in/",
+      "logo": "https://www.accrobictech.in/assets/accrobictech-logo-transparent.png",
+      "email": "accrobictech@gmail.com"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.accrobictech.in/websiteservices.html#service",
+      "name": "Website Design and Development Services",
+      "serviceType": "Website Design and Development",
+      "url": "https://www.accrobictech.in/websiteservices.html",
+      "description": "Professional website design and development services including responsive web design, SEO optimization, domain registration and web hosting.",
+      "provider": {
+        "@id": "https://www.accrobictech.in/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Website Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Responsive Web Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "SEO Optimization"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Domain Registration"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Hosting"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.accrobictech.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Website Services",
+          "item": "https://www.accrobictech.in/websiteservices.html"
+        }
       ]
     }
   ]
 }
 </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Website Services | AccrobicTech</title>
+  <title>Website Design & Development Services | AccrobicTech</title>
   <link rel="icon" type="image/png" href="assets/accrobictech-logo.png">
 
   <!-- SEO Meta Description -->
   <meta name="description"
-    content="Learn about AccrobicTech, founded by Bharat Bhatt. We provide website design and development, social media marketing, logo design, branding and digital marketing services.">
-
-  <!-- SEO Keywords -->
-  <meta name="keywords"
-    content="A,Acc,Accro,Accrob,Accrobic,AccrobicTech, AccrobicTech Solutions, AccrobicTech Founder, Bharat Bhatt, Digital Marketing Agency, Website Designing, Social Media Marketing, Logo Design, Branding">
+    content="AccrobicTech Solutions offers professional website design, responsive web development, SEO optimization, domain registration and web hosting services for businesses.">
 
   <!-- Author -->
   <meta name="author" content="Bharat Bhatt">
 
   <!-- Canonical URL -->
-  <link rel="canonical" href="https://accrobictech.in/websiteservices.html">
+  <link rel="canonical" href="https://www.accrobictech.in/websiteservices.html">
+
+  <meta name="robots" content="index, follow">
 
   <!-- Open Graph SEO -->
+  <!-- Open Graph SEO -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Website Services | AccrobicTech - Digital Business Growth Agency">
+
+  <meta property="og:title" content="Professional Website Design & Development | AccrobicTech">
+
   <meta property="og:description"
-    content="Discover AccrobicTech, a digital business growth agency founded by Bharat Bhatt.">
-  <meta property="og:url" content="https://accrobictech.in/websiteservices.html">
+    content="Build your digital presence with professional website design, responsive development, SEO and hosting services from AccrobicTech Solutions.">
+
+  <meta property="og:url" content="https://www.accrobictech.in/websiteservices.html">
+
   <meta property="og:site_name" content="AccrobicTech Solutions">
+
+  <meta property="og:image" content="https://www.accrobictech.in/assets/accrobictech-logo-transparent.png">
+
+  <meta property="og:image:alt" content="AccrobicTech Solutions Website Development Services">
+
+  <meta name="twitter:card" content="summary_large_image">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,12 +156,14 @@
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="styles.css">
+  <!-- <link rel="stylesheet" href="styles.css"> -->
   <link rel="stylesheet" href="website.css">
 
   <!-- Organization and Founder Structured Data -->
   <link rel="canonical" href="https://www.accrobictech.in/websiteservices.html">
   <meta name="robots" content="index, follow">
+
+  
 </head>
 
 <body>
@@ -129,8 +212,8 @@
           <span class="web-tag">OUR WEBSITE SERVICES</span>
           <h2>We Build Websites That <span>Grow Businesses.</span></h2>
           <p>
-            From creative design to a complete online presence,
-            we bring your ideas to life.
+            AccrobicTech Solutions provides professional website design and development services to help businesses
+            establish a strong online presence through responsive, user-friendly and SEO-friendly websites.
           </p>
         </div>
 
@@ -139,7 +222,8 @@
 
           <article class="project-card">
             <div class="project-visual medical">
-              <video src="assets/webpro.mp4" autoplay muted loop></video>
+              <video src="assets/webpro.mp4" autoplay muted loop playsinline preload="metadata"
+                aria-label="Cup Crunch website design demonstration"></video>
               <span>01</span>
               <i class="fa-solid fa-heart-pulse"></i>
             </div>
@@ -153,7 +237,8 @@
 
           <article class="project-card">
             <div class="project-visual food">
-              <video src="assets/webpro2.mp4" autoplay muted loop></video>
+              <video src="assets/webpro2.mp4" autoplay muted loop playsinline preload="metadata"
+                aria-label="Cup Crunch website design demonstration"></video>
               <span>02</span>
               <i class="fa-solid fa-utensils"></i>
             </div>
@@ -168,7 +253,8 @@
 
           <article class="project-card">
             <div class="project-visual event">
-              <video src="assets/webpro3.mp4" autoplay muted loop></video>
+              <video src="assets/webpro3.mp4" autoplay muted loop playsinline preload="metadata"
+                aria-label="Cup Crunch website design demonstration"></video>
               <span>03</span>
               <i class="fa-solid fa-calendar-check"></i>
             </div>
@@ -221,6 +307,53 @@
 
           </div>
         </div>
+
+
+        
+<section class="faq-section" id="website-faq">
+
+    <div class="website-faq-heading">
+        <span class="web-tag">HAVE QUESTIONS?</span>
+        <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-grid">
+
+        <details class="faq-item">
+            <summary>What website development services does AccrobicTech offer?</summary>
+            <p>AccrobicTech Solutions offers website design, responsive web development, SEO optimization, domain registration and web hosting services.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How much does website development cost?</summary>
+            <p>The cost depends on the website's design, features, functionality and business requirements. Contact us for a personalized quotation.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How long does it take to develop a website?</summary>
+            <p>The development timeline depends on the project size, required features and design complexity.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Will my website be mobile-friendly?</summary>
+            <p>We focus on responsive website design to provide a user-friendly experience across mobile phones, tablets and desktop computers.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Does AccrobicTech provide SEO services?</summary>
+            <p>AccrobicTech offers SEO optimization services to help improve website structure and organic search visibility.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Can AccrobicTech help with domain registration and hosting?</summary>
+            <p>Yes, we provide domain registration and web hosting services to help businesses establish their online presence.</p>
+        </details>
+
+    </div>
+
+</section>
+
+
 
         <div class="web-cta">
           <h3>Ready to Build Your Digital Presence?</h3>

@@ -828,6 +828,37 @@ button {
     --b-x: -16px;
 }
 
+.faq-grid {
+    max-width: 900px;
+    margin: 40px auto 0;
+}
+
+.faq-item {
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 15px;
+}
+
+.faq-item summary {
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq-item p {
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+.faq-item[open] {
+    border-color: #5693eb;
+}
+
+.faq-item a {
+    color: #5693eb;
+}
+
 .hero-bubble.b9 {
     width: 22px;
     height: 22px;
