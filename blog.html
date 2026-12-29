@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('accrobic-theme');
+        document.documentElement.dataset.theme = ['light','dark'].includes(saved) ? saved :
+          (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      } catch (_) {}
+    })();
+  </script>
+  <title>Website Design, SEO & Digital Growth Blog | AccrobicTech</title>
+  <meta name="description" content="Explore practical website design, SEO, AEO and digital growth guides for small businesses from AccrobicTech.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.accrobictech.in/blog.html">
+  <link rel="icon" type="image/png" href="assets/accrobictech-icon-transparent.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Digital Growth Insights | AccrobicTech">
+  <meta property="og:description" content="Practical guides on website design, search visibility and digital growth.">
+  <meta property="og:url" content="https://www.accrobictech.in/blog.html">
+  <meta property="og:site_name" content="AccrobicTech">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.accrobictech.in/#organization",
+        "name": "AccrobicTech",
+        "url": "https://www.accrobictech.in/",
+        "logo": "https://www.accrobictech.in/assets/accrobictech-logo-transparent.png"
+      },
+      {
+        "@type": "Blog",
+        "@id": "https://www.accrobictech.in/blog.html#blog",
+        "url": "https://www.accrobictech.in/blog.html",
+        "name": "AccrobicTech Digital Growth Blog",
+        "description": "Practical guides on website design, SEO, AEO and digital growth.",
+        "inLanguage": "en",
+        "publisher": {"@id":"https://www.accrobictech.in/#organization"},
+        "blogPost": [
+          {"@id":"https://www.accrobictech.in/blog.html#website-cost"},
+          {"@id":"https://www.accrobictech.in/blog.html#small-business-website"},
+          {"@id":"https://www.accrobictech.in/blog.html#seo-aeo-geo"},
+          {"@id":"https://www.accrobictech.in/blog.html#choose-agency"},
+          {"@id":"https://www.accrobictech.in/blog.html#responsive-design"}
+        ]
+      },
+      {
+        "@type":"BlogPosting","@id":"https://www.accrobictech.in/blog.html#website-cost",
+        "headline":"How much does a website cost in India?",
+        "url":"https://www.accrobictech.in/blog.html#website-cost",
+        "author":{"@id":"https://www.accrobictech.in/#organization"},
+        "isPartOf":{"@id":"https://www.accrobictech.in/blog.html#blog"}
+      },
+      {
+        "@type":"BlogPosting","@id":"https://www.accrobictech.in/blog.html#small-business-website",
+        "headline":"Why every small business needs a website",
+        "url":"https://www.accrobictech.in/blog.html#small-business-website",
+        "author":{"@id":"https://www.accrobictech.in/#organization"},
+        "isPartOf":{"@id":"https://www.accrobictech.in/blog.html#blog"}
+      },
+      {
+        "@type":"BlogPosting","@id":"https://www.accrobictech.in/blog.html#seo-aeo-geo",
+        "headline":"SEO vs AEO vs GEO: what is the difference?",
+        "url":"https://www.accrobictech.in/blog.html#seo-aeo-geo",
+        "author":{"@id":"https://www.accrobictech.in/#organization"},
+        "isPartOf":{"@id":"https://www.accrobictech.in/blog.html#blog"}
+      },
+      {
+        "@type":"BlogPosting","@id":"https://www.accrobictech.in/blog.html#choose-agency",
+        "headline":"How to choose a website development agency",
+        "url":"https://www.accrobictech.in/blog.html#choose-agency",
+        "author":{"@id":"https://www.accrobictech.in/#organization"},
+        "isPartOf":{"@id":"https://www.accrobictech.in/blog.html#blog"}
+      },
+      {
+        "@type":"BlogPosting","@id":"https://www.accrobictech.in/blog.html#responsive-design",
+        "headline":"Benefits of responsive website design",
+        "url":"https://www.accrobictech.in/blog.html#responsive-design",
+        "author":{"@id":"https://www.accrobictech.in/#organization"},
+        "isPartOf":{"@id":"https://www.accrobictech.in/blog.html#blog"}
+      },
+      {
+        "@type":"BreadcrumbList",
+        "itemListElement":[
+          {"@type":"ListItem","position":1,"name":"Home","item":"https://www.accrobictech.in/"},
+          {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.accrobictech.in/blog.html"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="blog.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="AccrobicTech home">
+        <img class="brand-logo" src="assets/accrobictech-logo-transparent.png" alt="AccrobicTech official logo">
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#work">Why us</a>
+        <a href="index.html#process">Our process</a>
+        <a href="blog.html" class="active">Blogs</a>
+        <a href="about.html#about">About us</a>
+        <a class="nav-cta" href="index.html#contact">Let’s work together <span>↗</span></a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode"
+          title="Toggle dark/light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Blog</span></nav>
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="eyebrow">AccrobicTech Insights</span>
+      <h1 id="hero-title">Ideas that move your <span>business forward.</span></h1>
+      <p>Explore practical strategies for website design, search visibility and building a stronger digital presence.</p>
+    </section>
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="featured-copy">
+        <span class="eyebrow">Featured guide · Website design</span>
+        <h2 id="featured-title">How much does a website cost in India?</h2>
+        <p>Understand what goes into a website budget, from design and development to domains, hosting and maintenance.</p>
+        <a class="button" href="#website-cost">Read the guide <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="visual-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="visual-line short"></div><div class="visual-line"></div><div class="visual-line"></div><div class="visual-grid"><span></span><span></span><span></span></div></div>
+        <div class="visual-tag">Design + development</div>
+      </div>
+    </section>
+    <section id="articles" aria-labelledby="articles-title">
+      <div class="list-heading">
+        <h2 id="articles-title">Explore articles</h2>
+        <div class="filters" aria-label="Filter articles">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="website" aria-pressed="false">Web design</button>
+          <button class="filter" type="button" data-filter="seo" aria-pressed="false">SEO &amp; AI</button>
+          <button class="filter" type="button" data-filter="growth" aria-pressed="false">Business growth</button>
+        </div>
+      </div>
+      <div class="cards">
+        <article class="card" data-category="growth website">
+          <span class="category">Business growth</span>
+          <h3><a href="#small-business-website">Why every small business needs a website</a></h3>
+          <p>Find out how an owned website can help customers discover your business, trust your brand and get in touch.</p>
+          <a class="read-link" href="#small-business-website" aria-label="Read why every small business needs a website">Read article ↗</a>
+        </article>
+        <article class="card" data-category="seo">
+          <span class="category">SEO &amp; AI</span>
+          <h3><a href="#seo-aeo-geo">SEO vs AEO vs GEO: what is the difference?</a></h3>
+          <p>Learn how traditional search, answer engines and AI-generated responses relate to your digital presence.</p>
+          <a class="read-link" href="#seo-aeo-geo" aria-label="Read SEO versus AEO versus GEO">Read article ↗</a>
+        </article>
+        <article class="card" data-category="website growth">
+          <span class="category">Web design</span>
+          <h3><a href="#choose-agency">How to choose a website development agency</a></h3>
+          <p>What to ask before hiring a website developer, from project scope to support and ownership.</p>
+          <a class="read-link" href="#choose-agency" aria-label="Read how to choose a website development agency">Read article ↗</a>
+        </article>
+        <article class="card" data-category="website">
+          <span class="category">Web design</span>
+          <h3><a href="#responsive-design">Benefits of responsive website design</a></h3>
+          <p>Discover why a mobile-friendly website is an important part of a smooth customer experience.</p>
+          <a class="read-link" href="#responsive-design" aria-label="Read benefits of responsive website design">Read article ↗</a>
+        </article>
+      </div>
+    </section>
+    <section class="guides" aria-label="Complete guides">
+      <h2>Read our guides</h2>
+      <article class="guide" id="website-cost">
+        <span class="category">Website design</span>
+        <h2>How much does a website cost in India?</h2>
+        <p class="byline">By AccrobicTech</p>
+        <p>The cost of a website in India depends on the number of pages, design requirements, functionality, content and ongoing maintenance. A simple information website normally requires less work than a custom online store or a web application.</p>
+        <h3>What affects your website budget?</h3>
+        <ul>
+          <li>Number of pages and complexity of the design.</li>
+          <li>Features such as contact forms, payments, booking or customer accounts.</li>
+          <li>Domain registration, hosting and ongoing support.</li>
+          <li>Content creation, technical SEO and mobile testing.</li>
+        </ul>
+        <p>For a small business, a focused homepage, service pages, an about page and a contact page can be a good starting point. Ask your developer for an itemised quotation and check which services have recurring costs.</p>
+        <p>Explore our <a href="websiteservices.html">website design and development services</a> or <a href="index.html#contact">request a project discussion</a>.</p>
+        <a class="back" href="#articles">Back to articles ↑</a>
+      </article>
+      <article class="guide" id="small-business-website">
+        <span class="category">Business growth</span>
+        <h2>Why every small business needs a website</h2>
+        <p class="byline">By AccrobicTech</p>
+        <p>A business website gives customers a central place to find accurate information about your services, brand and contact details. It also gives you an online presence that does not depend entirely on a social media platform.</p>
+        <h3>What should a small business website include?</h3>
+        <ul>
+          <li>A clear description of the business and its services.</li>
+          <li>Easy-to-find contact information and service areas.</li>
+          <li>Real examples of your work, with permission where needed.</li>
+          <li>Mobile-friendly navigation and a straightforward inquiry form.</li>
+        </ul>
+        <p>A website can support search visibility and customer trust, but it still needs helpful content and regular maintenance. Start with a small site that answers your customers' most important questions.</p>
+        <p><a href="websiteservices.html">See how AccrobicTech approaches website development.</a></p>
+        <a class="back" href="#articles">Back to articles ↑</a>
+      </article>
+      <article class="guide" id="seo-aeo-geo">
+        <span class="category">SEO &amp; AI</span>
+        <h2>SEO vs AEO vs GEO: what is the difference?</h2>
+        <p class="byline">By AccrobicTech</p>
+        <p>SEO helps people discover websites through search results. AEO focuses on giving direct, useful answers to questions. GEO focuses on making content easier for generative AI systems to understand and reference. All three benefit from accurate, accessible and trustworthy content.</p>
+        <h3>How can a business apply all three?</h3>
+        <ol>
+          <li><strong>SEO:</strong> Use descriptive page titles, logical internal links, readable headings and a crawlable website.</li>
+          <li><strong>AEO:</strong> Answer genuine customer questions clearly before adding supporting details.</li>
+          <li><strong>GEO:</strong> Publish useful original information, establish clear brand identity and support factual claims with reliable sources.</li>
+        </ol>
+        <p>Structured data can clarify the meaning of website content, but neither structured data nor a specific optimization technique guarantees inclusion in AI-generated answers or a first-page ranking.</p>
+        <a class="back" href="#articles">Back to articles ↑</a>
+      </article>
+      <article class="guide" id="choose-agency">
+        <span class="category">Website design</span>
+        <h2>How to choose a website development agency</h2>
+        <p class="byline">By AccrobicTech</p>
+        <p>Choose a website development agency by evaluating its relevant portfolio, understanding its development process and comparing what is included in the project quotation. Price alone does not show whether an agency is right for your business.</p>
+        <h3>Questions to ask before hiring</h3>
+        <ul>
+          <li>Can I see examples of your work on mobile and desktop?</li>
+          <li>What features, pages and revisions are included?</li>
+          <li>Who owns the domain, source code and website content?</li>
+          <li>How will updates, maintenance and technical support work?</li>
+          <li>Will the website have basic technical SEO and accessibility checks?</li>
+        </ul>
+        <p>Agree on the scope, milestones, payment terms and delivery requirements in writing. Review the finished website before launch.</p>
+        <p><a href="about.html">Learn about AccrobicTech</a> and explore our <a href="websiteservices.html">website portfolio</a>.</p>
+        <a class="back" href="#articles">Back to articles ↑</a>
+      </article>
+      <article class="guide" id="responsive-design">
+        <span class="category">Website design</span>
+        <h2>Benefits of responsive website design</h2>
+        <p class="byline">By AccrobicTech</p>
+        <p>Responsive website design allows a website's layout to adapt to different screen sizes, including mobile phones, tablets and desktop computers. It helps visitors read content and use forms without unnecessary zooming or horizontal scrolling.</p>
+        <h3>Why does it matter for businesses?</h3>
+        <ul>
+          <li>Customers can navigate and contact the business more easily on phones.</li>
+          <li>One adaptable website is easier to maintain than separate desktop and mobile versions.</li>
+          <li>Flexible layouts support a more consistent experience across devices.</li>
+        </ul>
+        <p>Test the website on different screen sizes, check navigation and form fields, and optimize large images. Responsive design should be combined with accessibility, fast page loading and clear content.</p>
+        <p>Interested in a responsive website? Explore our <a href="websiteservices.html">website services</a>.</p>
+        <a class="back" href="#articles">Back to articles ↑</a>
+      </article>
+    </section>
+    <section class="cta">
+      <div><h2>Ready to grow your digital presence?</h2><p>Let's discuss your website and your business goals.</p></div>
+      <a class="button" href="index.html#contact">Let's work together ↗</a>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner wrap">
+      <span>© <span id="year">2026</span> AccrobicTech. All rights reserved.</span>
+      <a href="mailto:accrobictech@gmail.com">accrobictech@gmail.com</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  
+</body>
+</html>
